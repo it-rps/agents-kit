@@ -22,7 +22,11 @@ orchestration framework used by RubPhone Trade. Drop it into **any** project
 Run this **inside the target project** (its current directory becomes the target):
 
 ```bash
+# npm <= 11
 npx github:it-rps/agents-kit
+
+# npm >= 12 blocks git dependencies by default — allow this one explicitly:
+npx --allow-git=all github:it-rps/agents-kit
 ```
 
 It copies the framework into `.agents/` + `.opencode/`, patches `package.json`
@@ -35,7 +39,7 @@ with a warning.
 To target a different directory (or name the project):
 
 ```bash
-npx github:it-rps/agents-kit --target ../my-app --name "My App"
+npx --allow-git=all github:it-rps/agents-kit --target ../my-app --name "My App"
 ```
 
 From a local clone of this kit:
