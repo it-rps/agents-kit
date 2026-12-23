@@ -1,0 +1,25 @@
+{
+  "name": "agents-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable, self-learning subagent orchestration kit for OpenCode projects: roster as code, waves, exclusive ownership, checkpoints, memory, HR/QA loop.",
+  "bin": {
+    "agents-kit": "./subagents/setup.mjs",
+    "agents-kit-setup": "./subagents/setup.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/it-rps/agents-kit.git"
+  },
+  "scripts": {
+    "setup": "node subagents/setup.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "subagents",
+    "template",
+    "README.md"
+  ]
+}
